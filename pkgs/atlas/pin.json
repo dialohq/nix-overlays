@@ -1,9 +1,9 @@
 {
-  "version": "v1.4.3-0281d57-canary",
+  "version": "v1.4.3-514196c-canary",
   "hashes": {
-    "darwin-arm64": "sha256-Bx+0zkZ9fVcBaXwRMPNvcMltjI8cxIIFyygK+/0jQXQ=",
-    "darwin-amd64": "sha256-ilbJ2JtEs9cIxCTQYy9UYKAY8ZhCiykKBCrfyOu+Hck=",
-    "linux-arm64": "sha256-5YZWN1IlK0hTe2OaYidccfJi0lufjMOs6QGpCLo2Vs4=",
-    "linux-amd64": "sha256-eZb3QqImvDO2z9oafsqRffm+TS0NsNjASBphLmDpbJo="
+    "darwin-arm64": "sha256-ui4NorWwgR4BgCeE9v0IwnVhx3FMd4wK3Uu3MKCnPd0=",
+    "darwin-amd64": "sha256-Nnk/caSqcGE5XZgpVAHUUUlc8nQnLWq2u+nN14SuzLw=",
+    "linux-arm64": "sha256-+olpf1FtOnXTwWzV9SsACtJqmJQjbTvo0bbqZFA3EhE=",
+    "linux-amd64": "sha256-o9VukOGV0KS/r5+PWOnfguZuJwzlmR4liwUrvUjxJ1U="
   }
 }
