@@ -22,6 +22,7 @@ or use the packages directly: `inputs.nix-overlays.packages.${system}.atlas`.
 ## Packages
 
 - `atlas` — pinned [atlas](https://atlasgo.io) canary binary (nixpkgs' atlas lags behind). Overrides `pkgs.atlas`.
+- `inc` — the [incident.io CLI](https://github.com/incident-io/inc). Run it with `nix run .#inc -- --help`.
 
 ## Updates
 

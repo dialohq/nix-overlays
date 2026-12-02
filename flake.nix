@@ -17,6 +17,7 @@
     # `nix run .#update` sweeps them all.
     overlays.default = final: prev: {
       atlas = final.callPackage ./pkgs/atlas {};
+      inc = final.callPackage ./pkgs/inc {};
     };
 
     packages = forAllSystems (pkgs: let
